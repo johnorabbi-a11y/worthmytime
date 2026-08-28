@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Four-Day Week Calculator | WorthMyTime</title>
+  <meta name="description" content="Estimate the salary, take-home and time trade-off of moving from a five-day week to four days.">
+  <link rel="canonical" href="https://worthmytime.co.uk/tools/four-day-week/">
+  <meta property="og:title" content="Four-Day Week Calculator | WorthMyTime">
+  <meta property="og:description" content="Estimate the salary, take-home and time trade-off of moving from a five-day week to four days.">
+  <meta property="og:url" content="https://worthmytime.co.uk/tools/four-day-week/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="WorthMyTime">
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://worthmytime.co.uk/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Four-Day Week Calculator",
+      "item": "https://worthmytime.co.uk/tools/four-day-week/"
+    }
+  ]
+}</script>
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What does four-day week calculator help with?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It helps you compare money, time and working costs so four-day week calculator is judged as a practical work-value decision rather than a headline salary figure."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is this financial advice?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. WorthMyTime provides general educational calculators and explanations. It does not give personalised financial, tax, pension or employment advice."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does the answer depend on my assumptions?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Working hours, commute days, tax position, pension treatment, bonus reliability and employer policy can all change the result."
+      }
+    }
+  ]
+}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="WorthMyTime home"><span class="brand-mark" aria-hidden="true">W</span><span>WorthMyTime</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle-line"></span><span class="sr-only">Menu</span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="/tools/true-hourly-rate/">True hourly rate</a>
+        <a href="/tools/compare-jobs/">Compare jobs</a>
+        <a href="/commuting/">Commuting</a>
+        <a href="/job-change-decisions/">Job decisions</a>
+        <a href="/methodology/">Methodology</a>
+        <a href="/about/">About</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-hero calculator-hero">
+      <div class="container">
+        <p class="eyebrow">Time back</p>
+        <h1>Four-Day Week Calculator</h1>
+        <p class="hero-lede">Estimate the salary, take-home and time trade-off of moving from a five-day week to four days.</p>
+        <p class="small-note">Built for UK work-value decisions. Figures are estimates and should not be treated as payroll, tax, pension or employment advice.</p>
+      </div>
+    </section>
+
+    <section class="section calculator-section">
+      <div class="container calculator-layout">
+        <form class="calculator-form" data-decision-tool="fourDay">
+          <div class="form-intro"><h2>Enter your assumptions</h2><p>Use realistic figures. Leave fields as zero if they do not apply.</p></div>
+          <div class="validation-box" data-validation hidden></div>
+          <fieldset>
+            <legend>Pay and pattern</legend>
+            <div class="form-grid">
+              <label><span>Current annual salary</span><input name="salaryA" type="number" min="0" step="100" value="35000" inputmode="decimal"></label>
+              <label><span>Alternative annual salary</span><input name="salaryB" type="number" min="0" step="100" value="40000" inputmode="decimal"></label>
+              <label><span>Hours per week</span><input name="hours" type="number" min="1" max="120" step="0.5" value="37.5" inputmode="decimal"></label>
+              <label><span>Weeks worked per year</span><input name="weeks" type="number" min="1" max="52" step="0.1" value="46.4" inputmode="decimal"></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Time and costs</legend>
+            <div class="form-grid">
+              <label><span>Commute or work cost per day</span><input name="dailyCost" type="number" min="0" step="1" value="12" inputmode="decimal"></label>
+              <label><span>Relevant days per week</span><input name="days" type="number" min="0" max="7" step="0.5" value="3" inputmode="decimal"></label>
+              <label><span>Travel or extra time per day (minutes)</span><input name="minutes" type="number" min="0" max="300" step="5" value="60" inputmode="decimal"></label>
+              <label><span>Employer pension or benefit value (%)</span><input name="benefitPercent" type="number" min="0" max="80" step="0.1" value="3" inputmode="decimal"></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Deductions</legend>
+            <div class="form-grid">
+              <label><span>Employee pension contribution (%)</span><input name="employeePensionPercent" type="number" min="0" max="80" step="0.1" value="5" inputmode="decimal"></label>
+              <label><span>Pension method</span><select name="pensionMethod"><option value="relief-at-source">Relief at source</option><option value="salary-sacrifice">Salary sacrifice</option><option value="none">No employee pension</option></select></label>
+              <label><span>Student loan plan</span><select name="undergraduateLoanPlan"><option value="none">None</option><option value="plan1">Plan 1</option><option value="plan2">Plan 2</option><option value="plan4">Plan 4</option><option value="plan5">Plan 5</option></select></label>
+              <label class="checkbox-label"><input name="hasPostgraduateLoan" type="checkbox"><span>Also repay a Postgraduate Loan</span></label>
+            </div>
+          </fieldset>
+          <div class="form-actions"><button class="button primary" type="submit">Calculate</button><button class="button secondary" type="reset">Reset</button></div>
+          <p class="privacy-note">This static calculator runs in your browser. It does not send your inputs to WorthMyTime.</p>
+        </form>
+        <aside class="results-panel" data-decision-result aria-live="polite">
+          <div class="results-heading"><p class="eyebrow">Estimated result</p><h2 data-result-title>Enter your details</h2><p data-result-summary>Use the calculator to compare money, time and working costs.</p></div>
+          <div class="result-card featured"><span>Main annual value</span><strong data-result="main">-</strong><p data-result-main-note>The central work-value result.</p></div>
+          <div class="result-card"><span>Monthly value</span><strong data-result="monthly">-</strong><p>Useful for budget decisions.</p></div>
+          <div class="result-card"><span>Time effect</span><strong data-result="time">-</strong><p>Estimated annual hours gained, lost or committed.</p></div>
+          <div class="result-card"><span>Hourly view</span><strong data-result="hourly">-</strong><p>Value divided by relevant hours where useful.</p></div>
+        </aside>
+      </div>
+    </section>
+    <article class="container content calculator-content">
+      <h2>How to use this calculator</h2>
+      <p>This calculator is designed to make a practical work decision clearer. It gives an estimate based on your inputs and keeps salary, time and work-related costs separate so the result is not reduced to one misleading headline number.</p>
+      <h2>What the result can and cannot tell you</h2>
+      <table class="comparison-table"><thead><tr><th>Factor</th><th>How to treat it</th></tr></thead><tbody><tr><td>Monthly affordability</td><td>The take-home reduction must fit essential costs.</td></tr><tr><td>Time regained</td><td>Extra time off is the central benefit.</td></tr><tr><td>Workload reality</td><td>Reduced pay is weaker if workload does not reduce.</td></tr></tbody></table>
+      <h2>Related guides</h2>
+      <div class="tool-grid"><a class="tool-card" href="/reduced-hours-and-four-day-week/"><span class="card-kicker">Related</span><h3>Reduced Hours and Four-Day Week Guides</h3><p>Understand the take-home pay, time and affordability trade-offs of reduced hours and four-day weeks.</p></a>
+        <a class="tool-card" href="/dropping-one-day-a-week/"><span class="card-kicker">Related</span><h3>Dropping One Day a Week</h3><p>Understand the salary, take-home pay and time trade-off of dropping one working day each week.</p></a>
+        <a class="tool-card" href="/going-from-five-days-to-four/"><span class="card-kicker">Related</span><h3>Going From Five Days to Four</h3><p>Compare a five-day week with a four-day week using pay, take-home income and time gained.</p></a>
+        <a class="tool-card" href="/part-time-salary-impact/"><span class="card-kicker">Related</span><h3>Part-Time Salary Impact</h3><p>Estimate how part-time work changes salary, take-home pay, hourly value and affordability.</p></a>
+        <a class="tool-card" href="/compressed-hours-vs-reduced-hours/"><span class="card-kicker">Related</span><h3>Compressed Hours vs Reduced Hours</h3><p>Understand the difference between compressed hours and reduced hours for pay, time and workload.</p></a>
+        <a class="tool-card" href="/affordability-of-working-fewer-hours/"><span class="card-kicker">Related</span><h3>Affordability of Working Fewer Hours</h3><p>Check whether working fewer hours is affordable by comparing take-home pay loss with time and cost savings.</p></a>
+        <a class="tool-card" href="/tools/true-hourly-rate/"><span class="card-kicker">Related</span><h3>true hourly rate</h3><p>Read how WorthMyTime separates salary, time, deductions and working costs.</p></a>
+        <a class="tool-card" href="/tools/compare-jobs/"><span class="card-kicker">Related</span><h3>compare jobs</h3><p>Read how WorthMyTime separates salary, time, deductions and working costs.</p></a>
+        <a class="tool-card" href="/tools/pay-rise-worth/"><span class="card-kicker">Related</span><h3>pay rise worth</h3><p>Read how WorthMyTime separates salary, time, deductions and working costs.</p></a>
+        <a class="tool-card" href="/tools/overtime-worth/"><span class="card-kicker">Related</span><h3>overtime worth</h3><p>Read how WorthMyTime separates salary, time, deductions and working costs.</p></a></div>
+      <h2>Methodology and assumptions</h2>
+      <p>Where take-home pay is estimated, the calculator uses the existing WorthMyTime 2026/27 employment tax estimator for England, Wales and Northern Ireland. It does not replace payroll software and does not model every tax-code, pension, benefit or employment-contract detail.</p>
+      <ul><li><a href="https://www.gov.uk/income-tax-rates/current-rates-and-allowances">GOV.UK Income Tax rates and allowances</a></li><li><a href="https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027">GOV.UK employer rates and thresholds 2026/27</a></li><li><a href="https://www.gov.uk/overtime-your-rights">GOV.UK overtime rights</a></li><li><a href="https://www.acas.org.uk/pay-for-working-extra-hours">Acas pay for working extra hours</a></li><li><a href="https://www.gov.uk/holiday-entitlement-rights">GOV.UK holiday entitlement</a></li></ul>
+      <h2>FAQ</h2>
+      <details><summary>What does four-day week calculator help with?</summary><p>It helps you compare money, time and working costs so four-day week calculator is judged as a practical work-value decision rather than a headline salary figure.</p></details><details><summary>Is this financial advice?</summary><p>No. WorthMyTime provides general educational calculators and explanations. It does not give personalised financial, tax, pension or employment advice.</p></details><details><summary>Why does the answer depend on my assumptions?</summary><p>Working hours, commute days, tax position, pension treatment, bonus reliability and employer policy can all change the result.</p></details>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><a class="brand footer-brand" href="/"><span class="brand-mark" aria-hidden="true">W</span><span>WorthMyTime</span></a><p>Know what your work is really worth.</p></div>
+      <nav aria-label="Footer navigation"><h2>Site</h2><a href="/about/">About</a><a href="/methodology/">Methodology</a><a href="/editorial-standards/">Editorial Standards</a></nav>
+      <nav aria-label="Legal navigation"><h2>Legal</h2><a href="/privacy/">Privacy</a><a href="/disclaimer/">Disclaimer</a></nav>
+      <nav aria-label="Related tools"><h2>Related tools</h2><a href="https://aftertaxtool.com/">AfterTaxTool</a><a href="https://creditroadmap.co.uk/">Credit Roadmap</a></nav>
+    </div>
+    <div class="container footer-bottom"><span>&copy; <span data-current-year>2026</span> WorthMyTime.</span><span>Information only. Not financial advice.</span></div>
+  </footer>
+  <script src="/assets/js/main.js" defer></script>
+  <script src="/assets/js/calculator-utils.js" defer></script>
+  <script src="/assets/js/uk-tax-2026-27.js" defer></script>
+  <script src="/assets/js/decision-calculators.js" defer></script>
+</body>
+</html>
+
