@@ -1,0 +1,80 @@
+url,cluster,type,decision,reason
+/tools/unpaid-leave-worth/,annualLeave,tool,Created,Distinct work-value intent adjacent to current evidence.
+/tools/night-shift-pay/,shift,tool,Created,Distinct work-value intent adjacent to current evidence.
+/tools/weekend-premium/,shift,tool,Created,Distinct work-value intent adjacent to current evidence.
+/tools/commute-time-cost/,commute,tool,Created,Distinct work-value intent adjacent to current evidence.
+/tools/wfh-salary-tradeoff/,remote,tool,Created,Distinct work-value intent adjacent to current evidence.
+/tools/pension-match-value/,pension,tool,Created,Distinct work-value intent adjacent to current evidence.
+/tools/on-call-allowance/,extraWork,tool,Created,Distinct work-value intent adjacent to current evidence.
+/tools/bonus-vs-salary/,extraWork,tool,Created,Distinct work-value intent adjacent to current evidence.
+/buying-vs-unpaid-leave/,annualLeave,guide,Created,Distinct work-value intent adjacent to current evidence.
+/value-of-one-day-annual-leave/,annualLeave,guide,Created,Distinct work-value intent adjacent to current evidence.
+/annual-leave-purchase-take-home-impact/,annualLeave,guide,Created,Distinct work-value intent adjacent to current evidence.
+/annual-leave-allowance-comparison/,annualLeave,guide,Created,Distinct work-value intent adjacent to current evidence.
+/bank-holidays-and-annual-leave-value/,annualLeave,guide,Created,Distinct work-value intent adjacent to current evidence.
+/compressed-hours-vs-extra-annual-leave/,annualLeave,guide,Created,Distinct work-value intent adjacent to current evidence.
+/shift-allowance-vs-higher-base-salary/,shift,guide,Created,Distinct work-value intent adjacent to current evidence.
+/permanent-nights-vs-days/,shift,guide,Created,Distinct work-value intent adjacent to current evidence.
+/unsocial-hours-premium/,shift,guide,Created,Distinct work-value intent adjacent to current evidence.
+/shift-pattern-annual-hours/,shift,guide,Created,Distinct work-value intent adjacent to current evidence.
+/four-on-four-off-shift-pattern/,shift,guide,Created,Distinct work-value intent adjacent to current evidence.
+/twelve-hour-shifts-vs-eight-hour-shifts/,shift,guide,Created,Distinct work-value intent adjacent to current evidence.
+/shift-allowance-pension-impact/,shift,guide,Created,Distinct work-value intent adjacent to current evidence.
+/total-employer-pension-value/,pension,guide,Created,Distinct work-value intent adjacent to current evidence.
+/pension-contribution-increase-impact/,pension,guide,Created,Distinct work-value intent adjacent to current evidence.
+/salary-sacrifice-pension-value/,pension,guide,Created,Distinct work-value intent adjacent to current evidence.
+/employer-contribution-comparison/,pension,guide,Created,Distinct work-value intent adjacent to current evidence.
+/salary-plus-pension-comparison/,pension,guide,Created,Distinct work-value intent adjacent to current evidence.
+/commute-cost-per-working-day/,commute,guide,Created,Distinct work-value intent adjacent to current evidence.
+/salary-required-for-longer-commute/,commute,guide,Created,Distinct work-value intent adjacent to current evidence.
+/train-commute-vs-driving/,commute,guide,Created,Distinct work-value intent adjacent to current evidence.
+/parking-cost-impact/,commute,guide,Created,Distinct work-value intent adjacent to current evidence.
+/relocation-vs-commuting/,commute,guide,Created,Distinct work-value intent adjacent to current evidence.
+/commute-percentage-of-take-home-pay/,commute,guide,Created,Distinct work-value intent adjacent to current evidence.
+/value-of-one-extra-wfh-day/,remote,guide,Created,Distinct work-value intent adjacent to current evidence.
+/two-vs-three-office-days/,remote,guide,Created,Distinct work-value intent adjacent to current evidence.
+/remote-working-time-savings/,remote,guide,Created,Distinct work-value intent adjacent to current evidence.
+/home-working-energy-cost-adjustment/,remote,guide,Created,Distinct work-value intent adjacent to current evidence.
+/reduced-hours-take-home-impact/,reduced,guide,Created,Distinct work-value intent adjacent to current evidence.
+/forty-hours-vs-thirty-two-hours/,reduced,guide,Created,Distinct work-value intent adjacent to current evidence.
+/value-of-an-extra-day-off/,reduced,guide,Created,Distinct work-value intent adjacent to current evidence.
+/salary-required-to-compensate-for-five-day-working/,reduced,guide,Created,Distinct work-value intent adjacent to current evidence.
+/pension-impact-of-reduced-hours/,reduced,guide,Created,Distinct work-value intent adjacent to current evidence.
+/salary-difference-after-commute/,job,guide,Created,Distinct work-value intent adjacent to current evidence.
+/job-benefits-comparison/,job,guide,Created,Distinct work-value intent adjacent to current evidence.
+/pension-adjusted-salary-comparison/,job,guide,Created,Distinct work-value intent adjacent to current evidence.
+/annual-leave-adjusted-job-comparison/,job,guide,Created,Distinct work-value intent adjacent to current evidence.
+/hours-adjusted-salary-comparison/,job,guide,Created,Distinct work-value intent adjacent to current evidence.
+/shift-job-vs-day-job/,job,guide,Created,Distinct work-value intent adjacent to current evidence.
+/overtime-break-even/,extraWork,guide,Created,Distinct work-value intent adjacent to current evidence.
+/saturday-overtime-value/,extraWork,guide,Created,Distinct work-value intent adjacent to current evidence.
+/sunday-overtime-value/,extraWork,guide,Created,Distinct work-value intent adjacent to current evidence.
+/overtime-vs-time-off/,extraWork,guide,Created,Distinct work-value intent adjacent to current evidence.
+/pay-rise-real-hourly-value/,extraWork,guide,Created,Distinct work-value intent adjacent to current evidence.
+/management-responsibility-vs-pay-rise/,extraWork,guide,Created,Distinct work-value intent adjacent to current evidence.
+/extra-hours-vs-higher-hourly-rate/,extraWork,guide,Created,Distinct work-value intent adjacent to current evidence.
+/on-call-allowance-value/,extraWork,guide,Created,Distinct work-value intent adjacent to current evidence.
+/buying-5-days-annual-leave/,,,Rejected,Quantity-only variant; calculator input handles day count.
+/three-office-days-vs-four-office-days/,,,Rejected,Quantity-only hybrid pattern; covered by two-vs-three-office-days and hybrid tool inputs.
+/commute-10-miles-vs-20-miles/,,,Rejected,Distance-only variant; commute calculators cover this.
+/pension-growth-calculator/,,,Rejected,Drifts into investment planning rather than employment value.
+/best-jobs-for-work-life-balance/,,,Rejected,Too generic and career-advice led for WorthMyTime.
+/salary-after-tax-by-amount/,,,Rejected,Belongs to SalaryDecoded/AfterTaxTool portfolio boundary.
+/car-finance-and-commuting/,,,Rejected,Too close to credit/finance content outside WorthMyTime scope.
+/remote-work-tax-relief/,,,Rejected,Narrow tax claim risk; better handled in tax-focused sites.
+/annual-leave-purchase-salary-impact/,,,Pruned after QA,Removed because the intent was duplicative or better handled by an existing calculator/hub.
+/shift-premium-percentage/,,,Pruned after QA,Removed because the intent was duplicative or better handled by an existing calculator/hub.
+/pension-match-value/,,,Pruned after QA,Removed because the intent was duplicative or better handled by an existing calculator/hub.
+/benefits-package-value/,,,Pruned after QA,Removed because the intent was duplicative or better handled by an existing calculator/hub.
+/hybrid-commute-savings/,,,Pruned after QA,Removed because the intent was duplicative or better handled by an existing calculator/hub.
+/commute-break-even-calculator/,,,Pruned after QA,Removed because the intent was duplicative or better handled by an existing calculator/hub.
+/five-days-vs-four-days/,,,Pruned after QA,Removed because the intent was duplicative or better handled by an existing calculator/hub.
+/total-compensation-comparison/,,,Pruned after QA,Removed because the intent was duplicative or better handled by an existing calculator/hub.
+/annual-leave-purchase-salary-impact/,,,Pruned after QA,Removed because the intent was duplicative or better handled by an existing calculator/hub.
+/shift-premium-percentage/,,,Pruned after QA,Removed because the intent was duplicative or better handled by an existing calculator/hub.
+/pension-match-value/,,,Pruned after QA,Removed because the intent was duplicative or better handled by an existing calculator/hub.
+/benefits-package-value/,,,Pruned after QA,Removed because the intent was duplicative or better handled by an existing calculator/hub.
+/hybrid-commute-savings/,,,Pruned after QA,Removed because the intent was duplicative or better handled by an existing calculator/hub.
+/commute-break-even-calculator/,,,Pruned after QA,Removed because the intent was duplicative or better handled by an existing calculator/hub.
+/five-days-vs-four-days/,,,Pruned after QA,Removed because the intent was duplicative or better handled by an existing calculator/hub.
+/total-compensation-comparison/,,,Pruned after QA,Removed because the intent was duplicative or better handled by an existing calculator/hub.

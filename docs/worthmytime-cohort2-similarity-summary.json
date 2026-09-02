@@ -1,0 +1,80 @@
+{
+  "canonical_urls": 115,
+  "html_files": 115,
+  "issues": [],
+  "warnings": [
+    "high similarity pairs 1272"
+  ],
+  "sitemap_count": 115,
+  "reachable_count": 115,
+  "unreachable_count": 0,
+  "orphan_count": 0,
+  "weak_inbound_count": 31,
+  "average_depth": 1.77,
+  "median_depth": 2,
+  "p95_depth": 2,
+  "max_depth": 3,
+  "high_similarity_pairs": 1272,
+  "minimum_inbound_sample": [
+    {
+      "url": "/tools/on-call-allowance/",
+      "inbound": 2,
+      "depth": 1
+    },
+    {
+      "url": "/tools/bonus-vs-salary/",
+      "inbound": 2,
+      "depth": 1
+    },
+    {
+      "url": "/hybrid-working-savings/",
+      "inbound": 2,
+      "depth": 2
+    },
+    {
+      "url": "/job-closer-to-home-vs-higher-paying-job/",
+      "inbound": 2,
+      "depth": 2
+    },
+    {
+      "url": "/higher-salary-vs-fewer-hours/",
+      "inbound": 2,
+      "depth": 2
+    },
+    {
+      "url": "/annual-leave-allowance-comparison/",
+      "inbound": 2,
+      "depth": 2
+    },
+    {
+      "url": "/bank-holidays-and-annual-leave-value/",
+      "inbound": 2,
+      "depth": 2
+    },
+    {
+      "url": "/compressed-hours-vs-extra-annual-leave/",
+      "inbound": 2,
+      "depth": 2
+    },
+    {
+      "url": "/unsocial-hours-premium/",
+      "inbound": 2,
+      "depth": 2
+    },
+    {
+      "url": "/shift-pattern-annual-hours/",
+      "inbound": 2,
+      "depth": 2
+    },
+    {
+      "url": "/four-on-four-off-shift-pattern/",
+      "inbound": 2,
+      "depth": 2
+    },
+    {
+      "url": "/twelve-hour-shifts-vs-eight-hour-shifts/",
+      "inbound": 2,
+      "depth": 2
+    }
+  ]
+}

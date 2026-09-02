@@ -1,0 +1,36 @@
+{
+  "created_urls": 63,
+  "skipped_existing": 0,
+  "after_sitemap_urls": 123,
+  "new_tools": 8,
+  "new_guides": 55,
+  "existing_pages_improved": 15,
+  "improved_pages": [
+    "/buying-annual-leave-calculator/",
+    "/tools/total-compensation/",
+    "/employer-pension-contribution-value/",
+    "/tools/shift-allowance/",
+    "/tools/commute-cost/",
+    "/compare-two-job-offers/",
+    "/night-shift-premium-worth-it/",
+    "/dropping-one-day-a-week/",
+    "/weekend-shift-premium/",
+    "/job-closer-to-home-vs-higher-paying-job/",
+    "/tools/four-day-week/",
+    "/tools/overtime-worth/",
+    "/better-pension-vs-higher-salary/",
+    "/annual-commute-cost/",
+    "/going-from-five-days-to-four/"
+  ],
+  "created_by_cluster": {
+    "annualLeave": 8,
+    "shift": 10,
+    "commute": 9,
+    "remote": 5,
+    "pension": 8,
+    "extraWork": 10,
+    "reduced": 6,
+    "job": 7
+  },
+  "rejected_count": 8
+}
