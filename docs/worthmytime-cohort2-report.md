@@ -97,8 +97,8 @@ Risk classification: moderate. The cohort is still controlled and intent-led, bu
 
 ## Portfolio Boundary Decisions
 
-- Salary/take-home calculations link out contextually to AfterTaxTool where useful.
-- Programmatic salary-by-amount content was rejected as a SalaryDecoded/AfterTaxTool responsibility.
+- Salary/take-home calculations link out contextually to SalaryDecoded where useful.
+- Programmatic salary-by-amount content was rejected as a SalaryDecoded responsibility.
 - Credit, lending and car-finance content was rejected as CreditRoadmap territory.
 - Pension-growth and investment-style content was rejected because WorthMyTime should stay focused on employment value.
 

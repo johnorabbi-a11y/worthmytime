@@ -9,7 +9,7 @@
   "reachable_count": 115,
   "unreachable_count": 0,
   "orphan_count": 0,
-  "weak_inbound_count": 31,
+  "weak_inbound_count": 30,
   "average_depth": 1.77,
   "median_depth": 2,
   "p95_depth": 2,
@@ -18,11 +18,6 @@
   "minimum_inbound_sample": [
     {
       "url": "/tools/on-call-allowance/",
-      "inbound": 2,
-      "depth": 1
-    },
-    {
-      "url": "/tools/bonus-vs-salary/",
       "inbound": 2,
       "depth": 1
     },
@@ -73,6 +68,11 @@
     },
     {
       "url": "/twelve-hour-shifts-vs-eight-hour-shifts/",
+      "inbound": 2,
+      "depth": 2
+    },
+    {
+      "url": "/shift-allowance-pension-impact/",
       "inbound": 2,
       "depth": 2
     }

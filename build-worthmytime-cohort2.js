@@ -101,7 +101,7 @@ const clusters = {
       ["/tools/overtime-worth/", "Overtime worth calculator"],
       ["/tools/pay-rise-worth/", "Pay rise worth calculator"],
       ["/tools/extra-shift/", "Extra shift calculator"],
-      ["/bonus-vs-salary-increase/", "Bonus vs salary increase"],
+      ["/tools/bonus-vs-salary/", "Bonus vs salary increase"],
       ["/promotion-vs-current-job/", "Promotion vs current job"]
     ]
   }
@@ -187,7 +187,7 @@ const rejected = [
   ["commute-10-miles-vs-20-miles", "Rejected", "Distance-only variant; commute calculators cover this."],
   ["pension-growth-calculator", "Rejected", "Drifts into investment planning rather than employment value."],
   ["best-jobs-for-work-life-balance", "Rejected", "Too generic and career-advice led for WorthMyTime."],
-  ["salary-after-tax-by-amount", "Rejected", "Belongs to SalaryDecoded/AfterTaxTool portfolio boundary."],
+  ["salary-after-tax-by-amount", "Rejected", "Belongs to SalaryDecoded portfolio boundary."],
   ["car-finance-and-commuting", "Rejected", "Too close to credit/finance content outside WorthMyTime scope."],
   ["remote-work-tax-relief", "Rejected", "Narrow tax claim risk; better handled in tax-focused sites."]
 ];
@@ -244,7 +244,7 @@ function footer() {
       <div><a class="brand footer-brand" href="/"><span class="brand-mark" aria-hidden="true">W</span><span>WorthMyTime</span></a><p>Know what your work is really worth.</p></div>
       <nav aria-label="Footer navigation"><h2>Site</h2><a href="/about/">About</a><a href="/methodology/">Methodology</a><a href="/editorial-standards/">Editorial Standards</a></nav>
       <nav aria-label="Legal navigation"><h2>Legal</h2><a href="/privacy/">Privacy</a><a href="/disclaimer/">Disclaimer</a></nav>
-      <nav aria-label="Related tools"><h2>Related tools</h2><a href="https://aftertaxtool.com/">AfterTaxTool</a><a href="https://creditroadmap.co.uk/">Credit Roadmap</a></nav>
+      <nav aria-label="Related tools"><h2>Related tools</h2><a href="https://salarydecoded.com/">SalaryDecoded</a><a href="https://creditroadmap.co.uk/">CreditRoadmap</a></nav>
     </div>
     <div class="container footer-bottom"><span>&copy; <span data-current-year>2026</span> WorthMyTime.</span><span>Information only. Not financial advice.</span></div>
   </footer>`;
@@ -386,7 +386,7 @@ function html(page) {
       <ul>
         <li><a href="/methodology/">WorthMyTime methodology</a></li>
         <li><a href="/editorial-standards/">Editorial standards</a></li>
-        <li><a href="https://aftertaxtool.com/salary-after-tax-uk.html">AfterTaxTool salary after tax calculator</a></li>
+        <li><a href="https://salarydecoded.com/uk/salary-calculator/">SalaryDecoded UK salary calculator</a></li>
       </ul>
       <h2>FAQ</h2>
       <details><summary>What does ${esc(page.title.toLowerCase())} help with?</summary><p>It helps you compare pay, time, costs and employment value so the decision is not reduced to the headline salary alone.</p></details>
