@@ -67,17 +67,17 @@
           <fieldset>
             <legend>Current pay</legend>
             <div class="form-grid">
-              <label><span>Annual gross salary</span><input name="grossSalary" type="number" min="1" step="100" value="35000" inputmode="decimal" required></label>
+              <label><span>Annual gross salary</span><input name="grossSalary" type="number" min="1" step="any" value="35000" inputmode="decimal" required></label>
               <label><span>Expected annual bonus excluding overtime</span><input name="bonus" type="number" min="0" step="100" value="0" inputmode="decimal"></label>
-              <label><span>Usual actual hours per week</span><input name="actualHours" type="number" min="0.1" max="120" step="0.5" value="40" inputmode="decimal" required></label>
-              <label><span>Weeks worked per year</span><input name="weeksWorked" type="number" min="1" max="52" step="0.5" value="46.4" inputmode="decimal" required></label>
+              <label><span>Usual actual hours per week</span><input name="actualHours" type="number" min="0.1" max="120" step="0.1" value="40" inputmode="decimal" required></label>
+              <label><span>Weeks worked per year</span><input name="weeksWorked" type="number" min="1" max="52" step="0.1" value="46.4" inputmode="decimal" required></label>
             </div>
           </fieldset>
 
           <fieldset>
             <legend>Overtime</legend>
             <div class="form-grid">
-              <label><span>Overtime hours per week</span><input name="overtimeHours" type="number" min="0.1" max="80" step="0.5" value="5" inputmode="decimal" required></label>
+              <label><span>Overtime hours per week</span><input name="overtimeHours" type="number" min="0.1" max="80" step="0.1" value="5" inputmode="decimal" required></label>
               <label><span>Overtime pay rate per hour</span><input name="overtimeRate" type="number" min="0.01" max="500" step="0.01" value="22" inputmode="decimal" required><small>Use the gross hourly overtime rate before tax and deductions.</small></label>
               <label><span>Extra travel or waiting time per week (minutes)</span><input name="extraCommuteMinutes" type="number" min="0" step="5" value="0" inputmode="decimal"></label>
               <label><span>Extra unavoidable overtime costs per week</span><input name="extraCosts" type="number" min="0" step="1" value="0" inputmode="decimal"><small>Only include costs caused by doing the overtime.</small></label>
@@ -153,7 +153,10 @@
       <details><summary>Does overtime affect student loan repayments?</summary><p>It can. Student loan deductions are based on income above the relevant threshold, so extra overtime income may increase deductions.</p></details>
       <details><summary>Is this accurate for every payslip?</summary><p>No. It is an annualised estimator. Payroll timing, tax codes, scheme rules and employer treatment of overtime can change exact payslip results.</p></details>
     </article>
-  </main>
+  <!-- wmt:decisions:start -->
+<section class="container content"><h2>Related calculations and examples</h2><ul class="work-value-nav"><li><a href="/overtime-with-unpaid-travel/">Overtime Pay After Travel Costs and Time</a></li><li><a href="/overtime-crossing-a-student-loan-threshold/">Overtime That Crosses a Student Loan Threshold</a></li></ul></section>
+<!-- wmt:decisions:end -->
+</main>
 
   <footer class="site-footer"><div class="container footer-grid"><div><a class="brand footer-brand" href="/"><span class="brand-mark" aria-hidden="true">W</span><span>WorthMyTime</span></a><p>Know what your work is really worth.</p></div><nav aria-label="Footer navigation"><h2>Site</h2><a href="/about/">About</a><a href="/methodology/">Methodology</a><a href="/editorial-standards/">Editorial Standards</a></nav><nav aria-label="Legal navigation"><h2>Legal</h2><a href="/privacy/">Privacy</a><a href="/disclaimer/">Disclaimer</a></nav><nav aria-label="Related tools"><h2>Related tools</h2><a href="https://salarydecoded.com/">SalaryDecoded</a><a href="https://creditroadmap.co.uk/">CreditRoadmap</a></nav></div><div class="container footer-bottom"><span>&copy; <span data-current-year>2026</span> WorthMyTime.</span><span>Information only. Not financial advice.</span></div></footer>
   <script src="/assets/js/main.js" defer></script>

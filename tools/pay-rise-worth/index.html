@@ -47,19 +47,19 @@
           <fieldset>
             <legend>Current package</legend>
             <div class="form-grid">
-              <label><span>Current annual salary</span><input name="currentSalary" type="number" min="1" step="100" value="35000" inputmode="decimal" required></label>
+              <label><span>Current annual salary</span><input name="currentSalary" type="number" min="1" step="any" value="35000" inputmode="decimal" required></label>
               <label><span>Current expected annual bonus</span><input name="currentBonus" type="number" min="0" step="100" value="0" inputmode="decimal"></label>
-              <label><span>Current actual hours per week</span><input name="currentHours" type="number" min="0.1" max="120" step="0.5" value="40" inputmode="decimal" required></label>
-              <label><span>Weeks worked per year</span><input name="weeksWorked" type="number" min="1" max="52" step="0.5" value="46.4" inputmode="decimal" required></label>
+              <label><span>Current actual hours per week</span><input name="currentHours" type="number" min="0.1" max="120" step="0.1" value="40" inputmode="decimal" required></label>
+              <label><span>Weeks worked per year</span><input name="weeksWorked" type="number" min="1" max="52" step="0.1" value="46.4" inputmode="decimal" required></label>
             </div>
           </fieldset>
 
           <fieldset>
             <legend>Proposed package</legend>
             <div class="form-grid">
-              <label><span>Proposed annual salary</span><input name="proposedSalary" type="number" min="1" step="100" value="40000" inputmode="decimal" required></label>
+              <label><span>Proposed annual salary</span><input name="proposedSalary" type="number" min="1" step="any" value="40000" inputmode="decimal" required></label>
               <label><span>Proposed expected annual bonus</span><input name="proposedBonus" type="number" min="0" step="100" value="0" inputmode="decimal"></label>
-              <label><span>Proposed actual hours per week</span><input name="proposedHours" type="number" min="0.1" max="120" step="0.5" value="40" inputmode="decimal" required><small>Increase this if the raise comes with regular extra hours or responsibilities.</small></label>
+              <label><span>Proposed actual hours per week</span><input name="proposedHours" type="number" min="0.1" max="120" step="0.1" value="40" inputmode="decimal" required><small>Increase this if the raise comes with regular extra hours or responsibilities.</small></label>
               <label><span>Extra unavoidable work costs per week</span><input name="extraWeeklyCosts" type="number" min="0" step="1" value="0" inputmode="decimal"><small>Only include new costs caused by the changed role.</small></label>
             </div>
           </fieldset>

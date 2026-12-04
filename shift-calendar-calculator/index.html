@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shift Calendar Calculator | WorthMyTime</title>
+  <meta name="description" content="Count shifts, shifts starting on weekends, actual hours and non-shift days for a repeating on/off rota.">
+  <link rel="canonical" href="https://worthmytime.co.uk/shift-calendar-calculator/">
+  <meta property="og:title" content="Shift Calendar Calculator | WorthMyTime">
+  <meta property="og:description" content="Count shifts, shifts starting on weekends, actual hours and non-shift days for a repeating on/off rota.">
+  <meta property="og:url" content="https://worthmytime.co.uk/shift-calendar-calculator/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="WorthMyTime">
+  <meta name="theme-color" content="#17463a">
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/work-value.css">
+  <script type="application/ld+json" data-wmt-schema>{"@context":"https://schema.org","@graph":[{"@type":"WebPage","url":"https://worthmytime.co.uk/shift-calendar-calculator/","name":"Shift Calendar Calculator","inLanguage":"en-GB","isPartOf":{"@id":"https://worthmytime.co.uk/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"item":"https://worthmytime.co.uk/","name":"Home"},{"@type":"ListItem","position":2,"item":"https://worthmytime.co.uk/shift-work-value/","name":"Overtime and shift work"},{"@type":"ListItem","position":3,"item":"https://worthmytime.co.uk/shift-calendar-calculator/","name":"Shift Calendar Calculator"}]},{"@type":"WebApplication","name":"Shift Calendar Calculator","url":"https://worthmytime.co.uk/shift-calendar-calculator/","applicationCategory":"FinanceApplication","browserRequirements":"JavaScript"}]}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="WorthMyTime home">
+        <span class="brand-mark" aria-hidden="true">W</span>
+        <span>WorthMyTime</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-line"></span>
+        <span class="sr-only">Menu</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="/tools/true-hourly-rate/">True hourly rate</a>
+        <a href="/tools/compare-jobs/">Compare jobs</a>
+        <a href="/methodology/">Methodology</a>
+        <a href="/about/">About</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="container"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/shift-work-value/">Overtime and shift work</a> / <span aria-current="page">Shift Calendar Calculator</span></nav></div>
+    <section class="page-hero calculator-hero"><div class="container"><h1>Shift Calendar Calculator</h1><p class="hero-lede">Count shifts, shifts starting on weekends, actual hours and non-shift days for a repeating on/off rota.</p></div></section>
+    <section class="section calculator-section"><div class="container calculator-layout">
+    <form class="calculator-form work-form" data-work-model="calendar" aria-controls="work-estimate">
+      <h2>Enter your figures</h2><p>Example inputs are editable and are not quotes. Figures stay in this browser.</p>
+      <fieldset><legend>Decision inputs</legend><div class="form-grid"><label><span>Calendar year</span><input name="year" type="number" inputmode="decimal" min="1900" max="2100" step="1" required value="2027"></label>
+<label><span>Month of first on-day in the rota cycle</span><input name="month" type="number" inputmode="decimal" min="1" max="12" step="1" required value="1"></label>
+<label><span>Day of month of first on-day</span><input name="date" type="number" inputmode="decimal" min="1" max="31" step="1" required value="1"></label>
+<label><span>Consecutive working days in cycle</span><input name="on" type="number" inputmode="decimal" min="1" max="60" step="1" required value="4"></label>
+<label><span>Consecutive non-working days in cycle</span><input name="off" type="number" inputmode="decimal" min="0" max="60" step="1" required value="4"></label>
+<label><span>Night starts at the end of the work block</span><input name="nights" type="number" inputmode="decimal" min="0" max="60" step="1" required value="0"></label>
+<label><span>Paid hours per shift</span><input name="duration" type="number" inputmode="decimal" min="0.25" max="24" step="any" required value="12"></label>
+<label><span>Gross pay per paid hour</span><input name="rate" type="number" inputmode="decimal" min="0" max="100000" step="any" required value="16"></label></div></fieldset>
+      <div class="form-actions"><button class="button primary" type="submit" disabled>Calculate</button>
+      <button class="button secondary" type="reset">Reset</button></div>
+      <p class="validation-box" data-work-error role="alert" hidden></p>
+      <noscript><p>JavaScript is needed to change the inputs. The example result is shown below.</p></noscript>
+    </form>
+    <aside class="results-panel work-results" id="work-estimate" aria-labelledby="work-estimate-title">
+      <h2 id="work-estimate-title">Estimated result</h2>
+      <dl class="work-value-rows" data-work-rows aria-live="polite"><div><dt>Shifts starting within the calendar year</dt><dd>184 shifts</dd></div><div><dt>Night shift starts</dt><dd>0 shifts</dd></div><div><dt>Other shift starts</dt><dd>184 shifts</dd></div><div><dt>Annual paid shift hours</dt><dd>2,208 hours</dd></div><div><dt>Average weekly hours across this year</dt><dd>42.35 hours</dd></div><div><dt>Days without a shift start</dt><dd>181 days</dd></div><div><dt>Saturday or Sunday shift starts</dt><dd>53 shifts</dd></div><div><dt>Weekends with at least one shift start</dt><dd>33 weekends</dd></div><div><dt>Weekends with both days worked</dt><dd>20 weekends</dd></div><div><dt>Gross shift pay at entered rate</dt><dd>£35,328.00</dd></div></dl>
+      <div class="work-copy"><button class="button secondary" type="button" data-work-copy hidden>Copy result</button><span class="work-copy-status" data-work-copy-status role="status"></span></div>
+    </aside></div></section><article class="container content calculator-content">
+    <section><h2>What to check before deciding</h2><p>Find the first on-day of a complete cycle in the selected calendar year. Use your actual hours paid for a shift; breaks and overnight overlaps do not change shift start dates here.</p></section>
+    <section><h2>Assumptions and sources</h2><p>Counts shift starts on exact dates, including leap years, repeating in both directions from the anchor date. Does not deduct holidays or sickness, split overnight shifts across days, or decide Working Time Regulations compliance.</p><p><a href="https://www.gov.uk/maximum-weekly-working-hours">GOV.UK maximum weekly working hours</a></p>
+    <p><a href="/methodology/">Calculation methodology</a> &middot; <a href="/disclaimer/">Limits of the estimate</a></p></section>
+    <section><h2>Related decisions</h2><ul class="work-value-nav"><li><a href="/four-on-six-off-annual-rota/">Four On, Six Off: Annual Shift and Weekend Count</a></li><li><a href="/three-on-three-off-working-year/">Three On, Three Off: Actual Shifts in a Calendar Year</a></li><li><a href="/two-days-two-nights-four-off-rotations/">Two Days, Two Nights, Four Off: Count Rotations</a></li><li><a href="/tools/overtime-worth/">Main overtime and shift work calculator</a></li><li><a href="/shift-work-value/">Overtime and shift work</a></li></ul></section></article>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="/">
+          <span class="brand-mark" aria-hidden="true">W</span>
+          <span>WorthMyTime</span>
+        </a>
+        <p>Know what your work is really worth.</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <h2>Site</h2>
+        <a href="/about/">About</a>
+        <a href="/methodology/">Methodology</a>
+        <a href="/editorial-standards/">Editorial Standards</a>
+      </nav>
+      <nav aria-label="Legal navigation">
+        <h2>Legal</h2>
+        <a href="/privacy/">Privacy</a>
+        <a href="/disclaimer/">Disclaimer</a>
+      </nav>
+      
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; <span data-current-year>2026</span> WorthMyTime.</span>
+      <span>Information only. Not financial advice.</span>
+    </div>
+  </footer>
+  <script src="/assets/js/main.js" defer></script>
+  <script src="/assets/js/uk-tax-2026-27.js" defer></script>
+<script src="/assets/js/work-value.js" defer></script>
+<script src="/assets/js/work-value-ui.js" defer></script>
+</body>
+</html>

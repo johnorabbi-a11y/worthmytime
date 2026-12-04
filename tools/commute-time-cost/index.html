@@ -67,6 +67,10 @@
     }
   ]
 }</script>
+<!-- wmt:calculator-head:start -->
+<link rel="stylesheet" href="/assets/css/work-value.css">
+<script type="application/ld+json" data-wmt-tool>{"@context":"https://schema.org","@type":"WebApplication","name":"Commute Time Cost Calculator","url":"https://worthmytime.co.uk/tools/commute-time-cost/","applicationCategory":"FinanceApplication"}</script>
+<!-- wmt:calculator-head:end -->
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -93,42 +97,31 @@
         <p class="small-note">Built for UK work-value decisions. Figures are estimates and should not be treated as payroll, tax, pension or employment advice.</p>
       </div>
     </section>
-    <section class="section calculator-section">
-      <div class="container calculator-layout">
-        <form class="calculator-form" data-decision-tool="commute">
-          <div class="form-intro"><h2>Enter your assumptions</h2><p>Use realistic figures. Leave fields as zero if they do not apply.</p></div>
-          <div class="validation-box" data-validation hidden></div>
-          <fieldset><legend>Pay and pattern</legend><div class="form-grid">
-            <label><span>Current annual salary</span><input name="salaryA" type="number" min="0" step="100" value="35000" inputmode="decimal"></label>
-            <label><span>Alternative annual salary</span><input name="salaryB" type="number" min="0" step="100" value="40000" inputmode="decimal"></label>
-            <label><span>Hours per week</span><input name="hours" type="number" min="1" max="120" step="0.5" value="37.5" inputmode="decimal"></label>
-            <label><span>Weeks worked per year</span><input name="weeks" type="number" min="1" max="52" step="0.1" value="46.4" inputmode="decimal"></label>
-          </div></fieldset>
-          <fieldset><legend>Time and costs</legend><div class="form-grid">
-            <label><span>Work cost per relevant day</span><input name="dailyCost" type="number" min="0" step="1" value="12" inputmode="decimal"></label>
-            <label><span>Relevant days per week</span><input name="days" type="number" min="0" max="7" step="0.5" value="3" inputmode="decimal"></label>
-            <label><span>Extra or saved time per day (minutes)</span><input name="minutes" type="number" min="0" max="300" step="5" value="60" inputmode="decimal"></label>
-            <label><span>Employer pension or benefit value (%)</span><input name="benefitPercent" type="number" min="0" max="80" step="0.1" value="3" inputmode="decimal"></label>
-          </div></fieldset>
-          <fieldset><legend>Deductions</legend><div class="form-grid">
-            <label><span>Employee pension contribution (%)</span><input name="employeePensionPercent" type="number" min="0" max="80" step="0.1" value="5" inputmode="decimal"></label>
-            <label><span>Pension method</span><select name="pensionMethod"><option value="relief-at-source">Relief at source</option><option value="salary-sacrifice">Salary sacrifice</option><option value="none">No employee pension</option></select></label>
-            <label><span>Student loan plan</span><select name="undergraduateLoanPlan"><option value="none">None</option><option value="plan1">Plan 1</option><option value="plan2">Plan 2</option><option value="plan4">Plan 4</option><option value="plan5">Plan 5</option></select></label>
-            <label class="checkbox-label"><input name="hasPostgraduateLoan" type="checkbox"><span>Also repay a Postgraduate Loan</span></label>
-          </div></fieldset>
-          <div class="form-actions"><button class="button primary" type="submit">Calculate</button><button class="button secondary" type="reset">Reset</button></div>
-          <p class="privacy-note">This static calculator runs in your browser. It does not send your inputs to WorthMyTime.</p>
-        </form>
-        <aside class="results-panel" data-decision-result aria-live="polite">
-          <div class="results-heading"><p class="eyebrow">Estimated result</p><h2 data-result-title>Enter your details</h2><p data-result-summary>Use the calculator to compare money, time and working costs.</p></div>
-          <div class="result-card featured"><span>Main annual value</span><strong data-result="main">-</strong><p data-result-main-note>The central work-value result.</p></div>
-          <div class="result-card"><span>Monthly value</span><strong data-result="monthly">-</strong><p>Useful for budget decisions.</p></div>
-          <div class="result-card"><span>Time effect</span><strong data-result="time">-</strong><p>Estimated annual hours gained, lost or committed.</p></div>
-          <div class="result-card"><span>Hourly view</span><strong data-result="hourly">-</strong><p>Value divided by relevant hours where useful.</p></div>
-        </aside>
-      </div>
-    </section>
-    <article class="container content calculator-content">
+    <!-- wmt:calculator:start -->
+<section class="section calculator-section"><div class="container calculator-layout">
+    <form class="calculator-form work-form" data-work-model="travelTime" aria-controls="work-estimate">
+      <h2>Enter your figures</h2><p>Example inputs are editable and are not quotes. Figures stay in this browser.</p>
+      <fieldset><legend>Decision inputs</legend><div class="form-grid"><label><span>Return trips per week</span><input name="trips" type="number" inputmode="decimal" min="0" max="7" step="any" required value="3"></label>
+<label><span>Working weeks per year (exclude time off)</span><input name="weeks" type="number" inputmode="decimal" min="0.01" max="53" step="any" required value="46"></label>
+<label><span>Minutes per return trip</span><input name="minutes" type="number" inputmode="decimal" min="0" max="1440" step="any" required value="60"></label>
+<label><span>Optional value of an hour of personal time</span><input name="timePrice" type="number" inputmode="decimal" min="0" max="100000" step="any" required value="12"></label>
+<label><span>Extra reliability buffer per return journey (minutes)</span><input name="buffer" type="number" inputmode="decimal" min="0" max="1440" step="any" required value="12"></label></div></fieldset>
+      <div class="form-actions"><button class="button primary" type="submit" disabled>Calculate</button>
+      <button class="button secondary" type="reset">Reset</button></div>
+      <p class="validation-box" data-work-error role="alert" hidden></p>
+      <noscript><p>JavaScript is needed to change the inputs. The example result is shown below.</p></noscript>
+    </form>
+    <aside class="results-panel work-results" id="work-estimate" aria-labelledby="work-estimate-title">
+      <h2 id="work-estimate-title">Estimated result</h2>
+      <dl class="work-value-rows" data-work-rows aria-live="polite"><div><dt>Annual time committed to travel</dt><dd>165.6 hours</dd></div><div><dt>Average monthly travel time</dt><dd>13.8 hours</dd></div><div><dt>Eight-hour days consumed</dt><dd>20.7 days</dd></div><div><dt>Illustrative value of travel time</dt><dd>£1,987.20</dd></div></dl>
+      <div class="work-copy"><button class="button secondary" type="button" data-work-copy hidden>Copy result</button><span class="work-copy-status" data-work-copy-status role="status"></span></div>
+    </aside></div></section><article class="container content calculator-content">
+    <section><h2>What to check before deciding</h2><p>Measure a typical door-to-door journey and include a reliability buffer only if you actually have to leave earlier.</p></section>
+    <section><h2>Assumptions and sources</h2><p>Include buffer or transfer time only if it is not in the entered journey duration. Only time you enter is counted. A chosen value for personal time is not a payment or a cash saving.</p><p><a href="https://www.gov.uk/tax-relief-for-employees/vehicles-you-use-for-work">HMRC mileage allowances and tax relief</a></p>
+    <p><a href="/methodology/">Calculation methodology</a> &middot; <a href="/disclaimer/">Limits of the estimate</a></p></section>
+    <section><h2>Related decisions</h2><ul class="work-value-nav"><li><a href="/commuting-time-with-a-connection-buffer/">Annual Commute Time Including Missed-Connection Buffer</a></li><li><a href="/tools/commute-cost/">Commute Cost Calculator</a></li><li><a href="/commuting/">Commuting and remote working</a></li></ul></section></article>
+<!-- wmt:calculator:end -->
+<article class="container content calculator-content">
       <h2>Direct answer</h2>
       <p>Put a salary value on commuting time and combine it with direct travel costs. The practical answer depends on the trade-off between money, time, reliability and the employer rules behind the offer.</p>
       <p>Commuting affects a job through direct cost, unpaid time, reliability and the working pattern required to earn the salary. WorthMyTime keeps those factors visible so you can compare the decision without pretending a single salary number tells the whole story.</p>
@@ -182,8 +175,10 @@
     <div class="container footer-bottom"><span>&copy; <span data-current-year>2026</span> WorthMyTime.</span><span>Information only. Not financial advice.</span></div>
   </footer>
   <script src="/assets/js/main.js" defer></script>
-  <script src="/assets/js/calculator-utils.js" defer></script>
-  <script src="/assets/js/uk-tax-2026-27.js" defer></script>
-  <script src="/assets/js/decision-calculators.js" defer></script>
+<!-- wmt:calculator-assets:start -->
+<script src="/assets/js/uk-tax-2026-27.js" defer></script>
+<script src="/assets/js/work-value.js" defer></script>
+<script src="/assets/js/work-value-ui.js" defer></script>
+<!-- wmt:calculator-assets:end -->
 </body>
 </html>

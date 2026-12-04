@@ -145,7 +145,7 @@
             <div class="form-grid">
               <label>
                 <span>Annual gross salary</span>
-                <input name="grossSalary" type="number" min="1" step="100" value="35000" inputmode="decimal" required>
+                <input name="grossSalary" type="number" min="1" step="any" value="35000" inputmode="decimal" required>
               </label>
               <label>
                 <span>Expected annual bonus</span>
@@ -163,11 +163,11 @@
             <div class="form-grid">
               <label>
                 <span>Contracted hours per week</span>
-                <input name="contractedHours" type="number" min="0.1" max="120" step="0.5" value="37.5" inputmode="decimal" required>
+                <input name="contractedHours" type="number" min="0.1" max="120" step="0.1" value="37.5" inputmode="decimal" required>
               </label>
               <label>
                 <span>Actual hours worked per week</span>
-                <input name="actualHours" type="number" min="0.1" max="120" step="0.5" value="40" inputmode="decimal" required>
+                <input name="actualHours" type="number" min="0.1" max="120" step="0.1" value="40" inputmode="decimal" required>
                 <small>Include regular unpaid extra hours if they are part of the reality of the job.</small>
               </label>
               <label>
@@ -176,7 +176,7 @@
               </label>
               <label>
                 <span>Weeks worked per year</span>
-                <input name="weeksWorked" type="number" min="1" max="52" step="0.5" value="46.4" inputmode="decimal" required>
+                <input name="weeksWorked" type="number" min="1" max="52" step="0.1" value="46.4" inputmode="decimal" required>
                 <small>46.4 roughly reflects 52 weeks less 28 days of leave for a 5-day week.</small>
               </label>
             </div>
@@ -367,7 +367,10 @@
         <p>Student loan deductions reduce estimated take-home pay, so they affect the net, time-committed and spendable rates shown by this calculator.</p>
       </details>
     </article>
-  </main>
+  <!-- wmt:decisions:start -->
+<section class="container content"><h2>Related calculations and examples</h2><ul class="work-value-nav"><li><a href="/annual-time-committed-to-work/">Total Employment Time Calculator</a></li><li><a href="/split-shift-gap-true-hourly-pay/">True Hourly Earnings With a Split-Shift Gap</a></li></ul></section>
+<!-- wmt:decisions:end -->
+</main>
 
   <footer class="site-footer">
     <div class="container footer-grid">

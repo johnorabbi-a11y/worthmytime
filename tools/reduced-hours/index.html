@@ -27,17 +27,17 @@
         <div class="form-intro"><h2>Compare current and reduced hours</h2><p>Use annual salary figures and actual weekly hours. Add commute or work-cost changes if reduced hours would change them.</p></div>
         <div class="validation-box" data-validation hidden></div>
         <fieldset><legend>Current role</legend><div class="form-grid">
-          <label><span>Current annual salary</span><input name="currentSalary" type="number" min="1" step="100" value="40000" inputmode="decimal" required></label>
+          <label><span>Current annual salary</span><input name="currentSalary" type="number" min="1" step="any" value="40000" inputmode="decimal" required></label>
           <label><span>Current expected annual bonus</span><input name="currentBonus" type="number" min="0" step="100" value="0" inputmode="decimal"></label>
-          <label><span>Current actual hours per week</span><input name="currentHours" type="number" min="0.1" max="120" step="0.5" value="40" inputmode="decimal" required></label>
-          <label><span>Weeks worked per year</span><input name="weeksWorked" type="number" min="1" max="52" step="0.5" value="46.4" inputmode="decimal" required></label>
+          <label><span>Current actual hours per week</span><input name="currentHours" type="number" min="0.1" max="120" step="0.1" value="40" inputmode="decimal" required></label>
+          <label><span>Weeks worked per year</span><input name="weeksWorked" type="number" min="1" max="52" step="0.1" value="46.4" inputmode="decimal" required></label>
           <label><span>Current commute time per week (minutes)</span><input name="currentCommuteMinutes" type="number" min="0" step="5" value="300" inputmode="decimal"></label>
           <label><span>Current commute and work costs per week</span><input name="currentCosts" type="number" min="0" step="1" value="55" inputmode="decimal"></label>
         </div></fieldset>
         <fieldset><legend>Reduced-hours role</legend><div class="form-grid">
-          <label><span>Proposed annual salary</span><input name="proposedSalary" type="number" min="1" step="100" value="32000" inputmode="decimal" required><small>Use pro-rata salary or the custom salary offered.</small></label>
+          <label><span>Proposed annual salary</span><input name="proposedSalary" type="number" min="1" step="any" value="32000" inputmode="decimal" required><small>Use pro-rata salary or the custom salary offered.</small></label>
           <label><span>Proposed expected annual bonus</span><input name="proposedBonus" type="number" min="0" step="100" value="0" inputmode="decimal"></label>
-          <label><span>Proposed actual hours per week</span><input name="proposedHours" type="number" min="0.1" max="120" step="0.5" value="32" inputmode="decimal" required></label>
+          <label><span>Proposed actual hours per week</span><input name="proposedHours" type="number" min="0.1" max="120" step="0.1" value="32" inputmode="decimal" required></label>
           <label><span>Proposed commute time per week (minutes)</span><input name="proposedCommuteMinutes" type="number" min="0" step="5" value="240" inputmode="decimal"></label>
           <label><span>Proposed commute and work costs per week</span><input name="proposedCosts" type="number" min="0" step="1" value="44" inputmode="decimal"></label>
         </div></fieldset>
@@ -65,7 +65,10 @@
     </div></div></section>
 
     <article class="container content calculator-content"><h2>How to read the result</h2><p>This calculator does not decide whether reduced hours are worth it. It shows the money trade-off, the time gained and how hourly value changes when work time, commuting and unavoidable costs move together.</p><h2>Methodology and assumptions</h2><p>The calculator reuses the WorthMyTime 2026/27 England, Wales and Northern Ireland employment tax estimator. It compares an annualised current-pay estimate with an annualised reduced-hours estimate. It does not model Scottish Income Tax, individual tax codes, benefits in kind, childcare, changing pension scheme rules or every payroll edge case.</p><p>For the wider approach, read the <a href="/methodology/">WorthMyTime methodology</a>. For important decisions, read the <a href="/disclaimer/">disclaimer</a>.</p><h2>FAQ</h2><details><summary>Is reducing hours always a pro-rata salary cut?</summary><p>No. Some employers use a strict pro-rata salary, while others negotiate custom arrangements. Enter the actual proposed salary if you have one.</p></details><details><summary>Why is the take-home reduction smaller than the gross reduction?</summary><p>Lower salary can reduce Income Tax, National Insurance, student loan deductions and pension contributions, so the take-home change can be smaller than the headline salary cut.</p></details><details><summary>Should commuting count?</summary><p>If fewer hours also means fewer journeys or less travel time, including commute changes gives a fuller time-committed view.</p></details><details><summary>Is this financial advice?</summary><p>No. It is a general estimator to help you understand trade-offs, not a recommendation to change your working pattern.</p></details></article>
-  </main>
+  <!-- wmt:decisions:start -->
+<section class="container content"><h2>Related calculations and examples</h2><ul class="work-value-nav"><li><a href="/reduced-hours-budget-floor/">Minimum Salary for Your Reduced-Hours Budget</a></li><li><a href="/full-time-or-part-time-after-childcare/">Full-Time vs Part-Time After Childcare</a></li><li><a href="/reduced-hours-losing-a-travel-pass/">Reducing Hours When Your Travel Pass Is Fixed</a></li><li><a href="/pension-increase-take-home-calculator/">Pension Contribution Change Calculator</a></li><li><a href="/holiday-when-reducing-hours-midyear/">Holiday Allowance When Hours Change Midyear</a></li></ul></section>
+<!-- wmt:decisions:end -->
+</main>
 
   <footer class="site-footer"><div class="container footer-grid"><div><a class="brand footer-brand" href="/"><span class="brand-mark" aria-hidden="true">W</span><span>WorthMyTime</span></a><p>Know what your work is really worth.</p></div><nav aria-label="Footer navigation"><h2>Site</h2><a href="/about/">About</a><a href="/methodology/">Methodology</a><a href="/editorial-standards/">Editorial Standards</a></nav><nav aria-label="Legal navigation"><h2>Legal</h2><a href="/privacy/">Privacy</a><a href="/disclaimer/">Disclaimer</a></nav><nav aria-label="Related tools"><h2>Related tools</h2><a href="https://salarydecoded.com/">SalaryDecoded</a><a href="https://creditroadmap.co.uk/">CreditRoadmap</a></nav></div><div class="container footer-bottom"><span>&copy; <span data-current-year>2026</span> WorthMyTime.</span><span>Information only. Not financial advice.</span></div></footer>
   <script src="/assets/js/main.js" defer></script>

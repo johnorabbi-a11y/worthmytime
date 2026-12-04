@@ -61,6 +61,10 @@
     }
   ]
 }</script>
+<!-- wmt:calculator-head:start -->
+<link rel="stylesheet" href="/assets/css/work-value.css">
+<script type="application/ld+json" data-wmt-tool>{"@context":"https://schema.org","@type":"WebApplication","name":"Total Compensation Calculator UK","url":"https://worthmytime.co.uk/tools/total-compensation/","applicationCategory":"FinanceApplication"}</script>
+<!-- wmt:calculator-head:end -->
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -88,51 +92,37 @@
       </div>
     </section>
 
-    <section class="section calculator-section">
-      <div class="container calculator-layout">
-        <form class="calculator-form" data-decision-tool="totalComp">
-          <div class="form-intro"><h2>Enter your assumptions</h2><p>Use realistic figures. Leave fields as zero if they do not apply.</p></div>
-          <div class="validation-box" data-validation hidden></div>
-          <fieldset>
-            <legend>Pay and pattern</legend>
-            <div class="form-grid">
-              <label><span>Current annual salary</span><input name="salaryA" type="number" min="0" step="100" value="35000" inputmode="decimal"></label>
-              <label><span>Alternative annual salary</span><input name="salaryB" type="number" min="0" step="100" value="40000" inputmode="decimal"></label>
-              <label><span>Hours per week</span><input name="hours" type="number" min="1" max="120" step="0.5" value="37.5" inputmode="decimal"></label>
-              <label><span>Weeks worked per year</span><input name="weeks" type="number" min="1" max="52" step="0.1" value="46.4" inputmode="decimal"></label>
-            </div>
-          </fieldset>
-          <fieldset>
-            <legend>Time and costs</legend>
-            <div class="form-grid">
-              <label><span>Commute or work cost per day</span><input name="dailyCost" type="number" min="0" step="1" value="12" inputmode="decimal"></label>
-              <label><span>Relevant days per week</span><input name="days" type="number" min="0" max="7" step="0.5" value="3" inputmode="decimal"></label>
-              <label><span>Travel or extra time per day (minutes)</span><input name="minutes" type="number" min="0" max="300" step="5" value="60" inputmode="decimal"></label>
-              <label><span>Employer pension or benefit value (%)</span><input name="benefitPercent" type="number" min="0" max="80" step="0.1" value="3" inputmode="decimal"></label>
-            </div>
-          </fieldset>
-          <fieldset>
-            <legend>Deductions</legend>
-            <div class="form-grid">
-              <label><span>Employee pension contribution (%)</span><input name="employeePensionPercent" type="number" min="0" max="80" step="0.1" value="5" inputmode="decimal"></label>
-              <label><span>Pension method</span><select name="pensionMethod"><option value="relief-at-source">Relief at source</option><option value="salary-sacrifice">Salary sacrifice</option><option value="none">No employee pension</option></select></label>
-              <label><span>Student loan plan</span><select name="undergraduateLoanPlan"><option value="none">None</option><option value="plan1">Plan 1</option><option value="plan2">Plan 2</option><option value="plan4">Plan 4</option><option value="plan5">Plan 5</option></select></label>
-              <label class="checkbox-label"><input name="hasPostgraduateLoan" type="checkbox"><span>Also repay a Postgraduate Loan</span></label>
-            </div>
-          </fieldset>
-          <div class="form-actions"><button class="button primary" type="submit">Calculate</button><button class="button secondary" type="reset">Reset</button></div>
-          <p class="privacy-note">This static calculator runs in your browser. It does not send your inputs to WorthMyTime.</p>
-        </form>
-        <aside class="results-panel" data-decision-result aria-live="polite">
-          <div class="results-heading"><p class="eyebrow">Estimated result</p><h2 data-result-title>Enter your details</h2><p data-result-summary>Use the calculator to compare money, time and working costs.</p></div>
-          <div class="result-card featured"><span>Main annual value</span><strong data-result="main">-</strong><p data-result-main-note>The central work-value result.</p></div>
-          <div class="result-card"><span>Monthly value</span><strong data-result="monthly">-</strong><p>Useful for budget decisions.</p></div>
-          <div class="result-card"><span>Time effect</span><strong data-result="time">-</strong><p>Estimated annual hours gained, lost or committed.</p></div>
-          <div class="result-card"><span>Hourly view</span><strong data-result="hourly">-</strong><p>Value divided by relevant hours where useful.</p></div>
-        </aside>
-      </div>
-    </section>
-    <article class="container content calculator-content">
+    <!-- wmt:calculator:start -->
+<section class="section calculator-section"><div class="container calculator-layout">
+    <form class="calculator-form work-form" data-work-model="reward" aria-controls="work-estimate">
+      <h2>Enter your figures</h2><p>Example inputs are editable and are not quotes. Figures stay in this browser.</p>
+      <fieldset><legend>Decision inputs</legend><div class="form-grid"><label><span>Annual gross salary</span><input name="salary" type="number" inputmode="decimal" min="0" max="2000000" step="any" required value="36000"></label>
+<label><span>Expected taxable annual bonus or allowances</span><input name="extras" type="number" inputmode="decimal" min="0" max="100000" step="any" required value="2500"></label>
+<label><span>Annual employer pension contribution in pounds</span><input name="employer" type="number" inputmode="decimal" min="0" max="100000" step="any" required value="1750"></label>
+<label><span>Annual personal value of other benefits</span><input name="perks" type="number" inputmode="decimal" min="0" max="100000" step="any" required value="400"></label>
+<label><span>Extra tax payable on those benefits</span><input name="benefitsTax" type="number" inputmode="decimal" min="0" max="100000" step="any" required value="0"></label>
+<label><span>Annual work expenses</span><input name="costs" type="number" inputmode="decimal" min="0" max="100000" step="any" required value="1800"></label></div></fieldset>
+<details class="work-payroll"><summary>Payroll assumptions</summary><fieldset><legend class="sr-only">Payroll assumptions</legend><div class="form-grid"><label><span>Income Tax region</span><select name="region"><option value="rest-uk" selected>England, Wales and Northern Ireland</option><option value="scotland">Scotland</option></select></label>
+<label><span>Employee pension (% of whole gross pay)</span><input name="pension" type="number" inputmode="decimal" min="0" max="50" step="any" required value="0"></label>
+<label><span>Pension arrangement</span><select name="method"><option value="net-pay" selected>Net pay</option><option value="salary-sacrifice">Salary sacrifice</option><option value="relief-at-source">Relief at source (no extra relief claimed)</option></select></label>
+<label><span>Undergraduate student loan</span><select name="loan"><option value="none" selected>None</option><option value="plan1">Plan 1</option><option value="plan2">Plan 2</option><option value="plan4">Plan 4</option><option value="plan5">Plan 5</option></select></label>
+<label><span>Postgraduate loan</span><select name="pg"><option value="no" selected>No</option><option value="yes">Yes</option></select></label></div></fieldset></details>
+      <div class="form-actions"><button class="button primary" type="submit" disabled>Calculate</button>
+      <button class="button secondary" type="reset">Reset</button></div>
+      <p class="validation-box" data-work-error role="alert" hidden></p>
+      <noscript><p>JavaScript is needed to change the inputs. The example result is shown below.</p></noscript>
+    </form>
+    <aside class="results-panel work-results" id="work-estimate" aria-labelledby="work-estimate-title">
+      <h2 id="work-estimate-title">Estimated result</h2>
+      <dl class="work-value-rows" data-work-rows aria-live="polite"><div><dt>Estimated gross package including employer pension and valued benefits</dt><dd>£40,650.00</dd></div><div><dt>Spendable cash after entered costs and benefit tax per year</dt><dd>£29,439.60</dd></div><div><dt>Spendable cash after entered costs and benefit tax per month</dt><dd>£2,453.30</dd></div><div><dt>Employer pension (not spendable)</dt><dd>£1,750.00</dd></div><div><dt>Personal benefit value after entered tax</dt><dd>£400.00</dd></div></dl>
+      <div class="work-copy"><button class="button secondary" type="button" data-work-copy hidden>Copy result</button><span class="work-copy-status" data-work-copy-status role="status"></span></div>
+    </aside></div></section><article class="container content calculator-content">
+    <section><h2>What to check before deciding</h2><p>Enter expected taxable extras conservatively, and enter personal value only for benefits you would actually use.</p></section>
+    <section><h2>Assumptions and sources</h2><p>Bonus assumption is editable. Pension and other benefits are kept separate from spendable money. If any benefit has a tax cost, enter a known amount rather than treating the benefit as tax-free.</p><p>Annualised 2026/27 employee Income Tax, Class 1 NI and selected pension and loan deductions. Assumes one employment, standard tax allowances and pension on whole gross pay. No other income, individual tax codes or extra relief-at-source claims; payroll and irregular pay can differ.</p><p><a href="https://www.gov.uk/workplace-pensions/what-you-your-employer-and-the-government-pay">GOV.UK workplace pension contributions</a> &middot; <a href="https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027">HMRC 2026/27 employer thresholds</a> &middot; <a href="https://www.gov.uk/repaying-your-student-loan/what-you-pay">Student Loans Company repayment guidance</a></p>
+    <p><a href="/methodology/">Calculation methodology</a> &middot; <a href="/disclaimer/">Limits of the estimate</a></p></section>
+    <section><h2>Related decisions</h2><ul class="work-value-nav"><li><a href="/compensation-with-uncertain-annual-bonus/">Total Compensation With an Uncertain Bonus</a></li><li><a href="/total-compensation-value/">Employment benefits and pensions</a></li></ul></section></article>
+<!-- wmt:calculator:end -->
+<article class="container content calculator-content">
       <h2>How to use this calculator</h2>
       <p>This calculator is designed to make a practical work decision clearer. It gives an estimate based on your inputs and keeps salary, time and work-related costs separate so the result is not reduced to one misleading headline number.</p>
       <h2>What the result can and cannot tell you</h2>
@@ -171,9 +161,11 @@
     <div class="container footer-bottom"><span>&copy; <span data-current-year>2026</span> WorthMyTime.</span><span>Information only. Not financial advice.</span></div>
   </footer>
   <script src="/assets/js/main.js" defer></script>
-  <script src="/assets/js/calculator-utils.js" defer></script>
-  <script src="/assets/js/uk-tax-2026-27.js" defer></script>
-  <script src="/assets/js/decision-calculators.js" defer></script>
+<!-- wmt:calculator-assets:start -->
+<script src="/assets/js/uk-tax-2026-27.js" defer></script>
+<script src="/assets/js/work-value.js" defer></script>
+<script src="/assets/js/work-value-ui.js" defer></script>
+<!-- wmt:calculator-assets:end -->
 </body>
 </html>
 

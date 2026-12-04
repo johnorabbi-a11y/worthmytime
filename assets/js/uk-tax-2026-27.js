@@ -35,6 +35,14 @@
       { label: "Higher rate", limit: 125140, rate: 0.4 },
       { label: "Additional rate", limit: Infinity, rate: 0.45 }
     ],
+    scottishBands: [
+      { label: "Starter rate", limit: 3967, rate: 0.19 },
+      { label: "Basic rate", limit: 16956, rate: 0.20 },
+      { label: "Intermediate rate", limit: 31092, rate: 0.21 },
+      { label: "Higher rate", limit: 62430, rate: 0.42 },
+      { label: "Advanced rate", limit: 125140, rate: 0.45 },
+      { label: "Top rate", limit: Infinity, rate: 0.48 }
+    ],
     niPrimaryThreshold: 12570,
     niUpperEarningsLimit: 50270,
     niMainRate: 0.08,
@@ -66,13 +74,14 @@
     return Math.max(0, ASSUMPTIONS.personalAllowance - reduction);
   }
 
-  function calculateIncomeTax(taxableIncomeAfterAllowance) {
+  function calculateIncomeTax(taxableIncomeAfterAllowance, region) {
     let remaining = positive(taxableIncomeAfterAllowance);
     let previousLimit = 0;
     let total = 0;
     const bandBreakdown = [];
 
-    ASSUMPTIONS.incomeTaxBands.forEach((band) => {
+    const bands = region === "scotland" ? ASSUMPTIONS.scottishBands : ASSUMPTIONS.incomeTaxBands;
+    bands.forEach((band) => {
       const width = band.limit === Infinity ? Infinity : band.limit - previousLimit;
       const amount = Math.min(remaining, width);
       const tax = amount * band.rate;
@@ -121,7 +130,7 @@
     const grossSalary = positive(input.grossSalary);
     const bonus = positive(input.bonus);
     const grossEmploymentIncome = grossSalary + bonus;
-    const pensionPercent = positive(input.employeePensionPercent) / 100;
+    const pensionPercent = Math.min(100, positive(input.employeePensionPercent)) / 100;
     const pensionMethod = input.pensionMethod || "none";
     const undergraduateLoanPlan = input.undergraduateLoanPlan || "none";
     const hasPostgraduateLoan = Boolean(input.hasPostgraduateLoan);
@@ -142,14 +151,15 @@
       ? grossEmployeePension * 0.8
       : 0;
 
+    const netPayPension = pensionMethod === "net-pay" ? grossEmployeePension : 0;
     const taxableEmploymentIncome = Math.max(0, grossEmploymentIncome - salarySacrificePension);
     const adjustedNetIncome = Math.max(
       0,
-      taxableEmploymentIncome - reliefAtSourceGrossPension
+      taxableEmploymentIncome - reliefAtSourceGrossPension - netPayPension
     );
     const personalAllowance = calculatePersonalAllowance(adjustedNetIncome);
-    const incomeTaxableAfterAllowance = Math.max(0, taxableEmploymentIncome - personalAllowance);
-    const incomeTax = calculateIncomeTax(incomeTaxableAfterAllowance);
+    const incomeTaxableAfterAllowance = Math.max(0, taxableEmploymentIncome - netPayPension - personalAllowance);
+    const incomeTax = calculateIncomeTax(incomeTaxableAfterAllowance, input.region);
     const nationalInsurance = calculateNationalInsurance(taxableEmploymentIncome);
 
     const studentLoanIncome = taxableEmploymentIncome;
@@ -164,6 +174,7 @@
     const annualTakeHome = roundMoney(
       grossEmploymentIncome -
       salarySacrificePension -
+      netPayPension -
       reliefAtSourceNetPaid -
       incomeTax.total -
       nationalInsurance -
@@ -187,12 +198,13 @@
       grossEmployeePension: roundMoney(grossEmployeePension),
       reliefAtSourceNetPaid: roundMoney(reliefAtSourceNetPaid),
       salarySacrificePension: roundMoney(salarySacrificePension),
+      netPayPension: roundMoney(netPayPension),
       annualTakeHome,
       monthlyTakeHome: roundMoney(annualTakeHome / 12)
     };
   }
 
-  global.WorthMyTimeTax2026 = {
+  const api = {
     ASSUMPTIONS,
     calculatePersonalAllowance,
     calculateIncomeTax,
@@ -200,4 +212,6 @@
     calculateLoanForPlan,
     estimateEmploymentDeductions
   };
-})(window);
+  if (typeof module === "object" && module.exports) module.exports = api;
+  else global.WorthMyTimeTax2026 = api;
+})(typeof window === "undefined" ? globalThis : window);

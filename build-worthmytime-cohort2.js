@@ -5,6 +5,10 @@ const ROOT = __dirname;
 const BASE = "https://worthmytime.co.uk";
 const DOCS = path.join(ROOT, "docs");
 
+if (fs.readFileSync(path.join(ROOT, "sitemap.xml"), "utf8").includes("<sitemapindex")) {
+  throw new Error("This archived cohort script does not support the current inventory. Use node scripts/build.js --write.");
+}
+
 const existingUrls = new Set(readSitemap());
 const existingPaths = new Set([...existingUrls].map((u) => new URL(u).pathname));
 

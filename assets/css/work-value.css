@@ -1,0 +1,30 @@
+.work-form fieldset { min-width: 0; }
+.work-form .form-grid > label { min-width: 0; }
+.work-form .form-grid input, .work-form .form-grid select { width: 100%; min-width: 0; }
+.work-payroll { margin: 0 0 1.1rem; }
+.work-payroll summary { color: var(--brand-dark); cursor: pointer; font-weight: 800; padding: .25rem 0; }
+.work-payroll fieldset { margin-top: .5rem; }
+.work-results { align-self: start; }
+.work-value-rows { margin: 0; }
+.work-value-rows > div { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .5rem 1rem; padding: .65rem 0; border-bottom: 1px solid #c8d6ce; }
+.work-value-rows > div:first-child dd { font-weight: 800; }
+.work-value-rows dd { margin: 0; text-align: right; font-variant-numeric: tabular-nums; }
+.work-value-nav { margin: 1.5rem 0; padding-left: 1.25rem; }
+.work-value-nav li { margin-bottom: .55rem; }
+.work-value-table { max-width: 100%; overflow: auto; }
+.work-value-table th, .work-value-table td { padding: .65rem .75rem; text-align: left; border-bottom: 1px solid #c8d6ce; }
+.work-value-table table { border-collapse: collapse; width: 100%; }
+.work-copy { margin-top: 1rem; }
+.work-copy-status { margin-left: .75rem; }
+.work-ad { min-height: 90px; }
+.work-ad > [data-work-ad] { min-height: inherit; }
+[hidden] { display: none !important; }
+@media (max-width: 600px) {
+  .work-value-rows > div { grid-template-columns: 1fr; gap: .2rem; }
+  .work-value-rows dd { text-align: left; }
+  .work-ad { min-height: 110px; }
+}
+@media print {
+  .site-header, .site-footer, .work-form, .work-copy, .work-commercial { display: none !important; }
+  .work-results { box-shadow: none; }
+}
